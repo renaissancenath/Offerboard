@@ -1,0 +1,17 @@
+# excel lock files + my personal stuff (never goes public)
+~$*
+*.xlsm
+!excel/OfferBoard.xlsm
+MyBoard.xlsx
+my_tasks.json
+*.tmp
+
+# tableau junk
+*.twbr
+*.tdsr
+Bookmarks/
+Logs/
+
+__pycache__/
+.DS_Store
+Thumbs.db
