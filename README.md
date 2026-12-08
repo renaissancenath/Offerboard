@@ -24,7 +24,7 @@ It needs about 4 weeks of history before it trusts itself. Until then it shows a
 
 ## Using it
 
-1. Download `excel/OfferBoard.xlsm` (or grab it from Releases)
+1. Download `excel/OfferBoard.xlsm` (or grab it from Releases [OfferBoard v1.0](https://github.com/renaissancenath/Offerboard/releases/tag/v1.0))
 2. Right-click it → Properties → tick **Unblock** → OK. Windows blocks macros in downloaded files, this lets them run
 3. Open it and click **Enable Content**
 
